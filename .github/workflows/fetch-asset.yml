@@ -15,7 +15,7 @@ jobs:
         env: { SRC: "${{ inputs.url }}", DEST: "${{ inputs.path }}" }
         run: |
           curl -fsSL "$SRC" -o /tmp/src.png
-          sudo apt-get -qq install -y webp >/dev/null
+          python3 -m pip install -q pillow
           python3 -c "from PIL import Image; im=Image.open('/tmp/src.png').convert('RGB'); im.thumbnail((2048,2048)); im.save('$DEST', quality=80, optimize=True, progressive=True)"
           ls -la "$DEST"
       - name: Commit
