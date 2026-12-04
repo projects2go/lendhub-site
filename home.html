@@ -109,8 +109,7 @@
 
 <main id="main">
 
-<section class="hero hero-anim" aria-labelledby="h1">
-  <canvas class="net" aria-hidden="true"></canvas>
+<section class="hero" aria-labelledby="h1">
   <div class="wrap">
     <div class="hero-copy">
       <p class="audience">For Ontario mortgage brokers &amp; Level 2 mortgage agents</p>
@@ -118,36 +117,14 @@
       <p class="lede">One lender fee with your referral fee built in, not stacked on top. No legals &amp; no appraisals on our Quick &amp; Easy Mortgage process.</p>
       <div class="actions">
         <a class="btn btn-ink" href="#submit">Send a file</a>
-        <button class="btn btn-line" type="button" id="watch-open">Watch the 85-second overview</button>
+        <a class="btn btn-line" href="#fees">See the fee math</a>
       </div>
     </div>
-
-    <figure class="viz" aria-labelledby="viz-cap">
-      <figcaption id="viz-cap" class="viz-cap">Upfront fees on a $50,000 2nd</figcaption>
-      <div class="towers">
-        <div class="tower typ" data-tower="typ">
-          <div class="stack">
-            <div class="blk" data-h="2750"><span>Lender fee</span><em>$2,500–$3,000</em></div>
-            <div class="blk" data-h="1750"><span>Broker fee</span><em>$1,500–$2,000</em></div>
-            <div class="blk" data-h="3750"><span>Legal fee</span><em>$3,500–$4,000</em></div>
-            <div class="blk" data-h="625"><span>Appraisal</span><em>$500–$750</em></div>
-          </div>
-          <p class="t-name">Typical private 2nd</p>
-          <p class="t-total">$8,000–$9,750</p>
-        </div>
-        <div class="tower lh" data-tower="lh">
-          <div class="stack">
-            <div class="blk main" data-h="5000"><span>Lender fee</span><em>$5,000</em><small>your $2,000 referral fee inside</small></div>
-            <div class="blk" data-h="999"><span>Admin fee</span><em>$999 + HST</em></div>
-            <div class="blk burst" data-h="3750"><span>Legal fee</span><em>$0</em></div>
-            <div class="blk burst" data-h="625"><span>Appraisal</span><em>$0</em></div>
-          </div>
-          <p class="t-name">LendHub Quick &amp; Easy</p>
-          <p class="t-total"><span class="count" data-to="5999">$5,999</span></p>
-          <p class="gap">Less upfront for your client</p>
-        </div>
-      </div>
-      <button class="replay" type="button" aria-label="Replay the fee animation">Replay</button>
+    <figure class="hero-video" id="watch">
+      <video controls preload="none" playsinline poster="assets/video-poster.jpg" width="1280" height="720" aria-label="How LendHub works for brokers, 85 seconds">
+        <source src="assets/lendhub-broker-video.mp4" type="video/mp4">
+      </video>
+      <figcaption>How LendHub works, in 85 seconds</figcaption>
     </figure>
   </div>
   <ul class="hero-terms" aria-label="Key terms">
@@ -157,7 +134,7 @@
     <li><b>4%</b><span>Referral fee, paid the Friday after funding</span></li>
   </ul>
 </section>
-<p class="wrap hero-fine">Rates are case specific and driven by LTV and credit. 9.99% applies to 2nds at 65% LTV with a 650+ beacon; exceptions can apply. Rates as of [date] and subject to change. Fee figures are illustrative; typical private mortgage figures are market estimates [source and date to confirm]. Business-to-business information for licensed mortgage professionals, not an offer to borrowers.</p>
+<p class="wrap hero-fine">Rates are case specific and driven by LTV and credit. 9.99% applies to 2nds at 65% LTV with a 650+ beacon; exceptions can apply. Rates as of [date] and subject to change. Business-to-business information for licensed mortgage professionals, not an offer to borrowers.</p>
 
 <section class="sec" id="products" aria-labelledby="products-h">
   <div class="wrap">
@@ -348,13 +325,6 @@
   </div>
 </footer>
 
-<dialog class="vid" id="vid" aria-label="How LendHub works, 85 seconds">
-  <button class="vid-close" type="button" id="watch-close" aria-label="Close video">Close</button>
-  <video controls preload="none" playsinline poster="assets/video-poster.jpg" width="1280" height="720">
-    <source src="assets/lendhub-broker-video.mp4" type="video/mp4">
-  </video>
-</dialog>
-
 <dialog class="pro" id="pro" aria-labelledby="pro-h">
   <div class="in">
     <img src="assets/lendhub-logo.svg" alt="LendHub" width="126" height="28">
@@ -388,6 +358,5 @@
   if(f){f.addEventListener('submit',function(e){e.preventDefault();document.getElementById('ask-status').textContent='Preview only: this form is not connected yet. Email info@lend-hub.ca or your BDM directly.';});}
 })();
 </script>
-<script src="assets/hero-anim.js" defer></script>
 </body>
 </html>
