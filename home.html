@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LendHub | Private 2nd mortgage lender for Ontario mortgage brokers</title>
-<meta name="description" content="Private 2nd mortgages for licensed Ontario mortgage brokers and agents. From 9.99%, one lender fee with your 4% referral fee built in, no legals or appraisals on Quick & Easy files, funded in 48 hours.">
+<meta name="description" content="Private 2nd mortgage lender for Ontario brokers and Level 2 agents. From 9.99%, referral fee built into one lender fee, no legals or appraisals on Quick & Easy files.">
 <!-- PREVIEW: locked until FSRA approval. At launch switch to "index, follow" -->
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://lend-hub.ca/">
@@ -17,7 +17,7 @@
 <meta property="og:locale" content="en_CA">
 <meta property="og:url" content="https://lend-hub.ca/">
 <meta property="og:title" content="LendHub — private 2nd mortgages for Ontario mortgage brokers">
-<meta property="og:description" content="From 9.99%. One lender fee with your referral fee built in. No legals or appraisals on our Quick & Easy process. Funded in 48 hours.">
+<meta property="og:description" content="For Ontario mortgage brokers and Level 2 agents. 2nds from 9.99%. One lender fee with your referral fee built in. No legals or appraisals on our Quick & Easy process.">
 <meta property="og:image" content="https://lend-hub.ca/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -33,7 +33,7 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["Organization", "FinancialService"],
+      "@type": "Organization",
       "@id": "https://lend-hub.ca/#lendhub",
       "name": "LendHub",
       "legalName": "2778886 Ontario Corp.",
@@ -43,7 +43,8 @@
       "telephone": "+1-800-675-7957",
       "email": "info@lend-hub.ca",
       "areaServed": { "@type": "AdministrativeArea", "name": "Ontario, Canada" },
-      "audience": { "@type": "BusinessAudience", "audienceType": "Licensed Ontario mortgage brokers and mortgage agents" }
+      "audience": { "@type": "BusinessAudience", "audienceType": "Licensed Ontario mortgage brokers and Level 2 mortgage agents" },
+      "subOrganization": { "@id": "https://lend-hub.ca/#admin" }
     },
     {
       "@type": "Organization",
@@ -66,20 +67,20 @@
       "@id": "https://lend-hub.ca/#faq",
       "mainEntity": [
         { "@type": "Question", "name": "Does LendHub lend directly to borrowers?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. LendHub works only through licensed Ontario mortgage brokerages. Borrowers should speak with a licensed mortgage broker or agent." } },
+          "acceptedAnswer": { "@type": "Answer", "text": "No. LendHub works only through licensed Ontario mortgage brokerages and is not itself a mortgage brokerage. Borrowers should speak with a licensed mortgage broker or agent." } },
         { "@type": "Question", "name": "What rates does LendHub offer on 2nd mortgages?",
           "acceptedAnswer": { "@type": "Answer", "text": "2nd mortgages start at 9.99% at 65% LTV with a 650+ beacon. Exceptions can apply. Every rate is case specific and driven by LTV and credit." } },
-        { "@type": "Question", "name": "What is the LendHub Quick & Easy Mortgage process?",
-          "acceptedAnswer": { "@type": "Answer", "text": "LendHub's own process for 2nd mortgages up to $100,000 net, higher on exception. No legals and no appraisals. Funded within 48 hours of signed commitment." } },
-        { "@type": "Question", "name": "How is the broker referral fee paid?",
+        { "@type": "Question", "name": "What is the Quick & Easy Mortgage process?",
+          "acceptedAnswer": { "@type": "Answer", "text": "LendHub's own process for 2nd mortgages up to $100,000 net, higher on exception. No legals and no appraisals. Funded within 48 hours of signed commitment, once conditions are met." } },
+        { "@type": "Question", "name": "How is my referral fee paid?",
           "acceptedAnswer": { "@type": "Answer", "text": "A 4% referral fee is built into the single LendHub lender fee, not added on top. It is paid the Friday after funding, or the broker can apply it 1:1 to buy down the rate." } },
         { "@type": "Question", "name": "Are there prepayment penalties?",
           "acceptedAnswer": { "@type": "Answer", "text": "No. Terms are fully open, with no penalties on full or partial repayment." } },
-        { "@type": "Question", "name": "Which submission platforms does LendHub accept?",
+        { "@type": "Question", "name": "Which submission platforms do you accept?",
           "acceptedAnswer": { "@type": "Answer", "text": "Finmo, Velocity, Filogix and BOSS. Files can also be emailed to info@lend-hub.ca." } },
         { "@type": "Question", "name": "Who administers LendHub mortgages?",
           "acceptedAnswer": { "@type": "Answer", "text": "Every mortgage funded by LendHub is administered by LendHub Admin Corp., an FSRA-licensed Mortgage Administrator and a related company under common ownership." } },
-        { "@type": "Question", "name": "Where in Ontario does LendHub lend?",
+        { "@type": "Question", "name": "Where in Ontario do you lend?",
           "acceptedAnswer": { "@type": "Answer", "text": "Across Ontario, including the GTA and rural properties." } }
       ]
     }
@@ -111,14 +112,14 @@
 <section class="hero" aria-labelledby="h1">
   <div class="wrap">
     <div>
-      <p class="audience">For licensed Ontario mortgage brokers &amp; agents</p>
+      <p class="audience">For Ontario mortgage brokers &amp; Level 2 mortgage agents</p>
       <h1 id="h1">2nd mortgages starting at 9.99%.</h1>
       <p class="lede">One lender fee with your referral fee built in, not stacked on top. No legals &amp; no appraisals on our Quick &amp; Easy Mortgage process.</p>
       <div class="actions">
         <a class="btn btn-ink" href="#submit">Send a file</a>
         <a class="btn btn-line" href="#watch">Watch the 85-second overview</a>
       </div>
-      <p class="fine">Rates are case specific and driven by LTV and credit. 9.99% applies to 2nds at 65% LTV with a 650+ beacon; exceptions can apply. Business-to-business information for licensed mortgage professionals, not an offer to borrowers.</p>
+      <p class="fine">Rates are case specific and driven by LTV and credit. 9.99% applies to 2nds at 65% LTV with a 650+ beacon; exceptions can apply. Rates as of [date] and subject to change. Business-to-business information for licensed mortgage professionals, not an offer to borrowers.</p>
     </div>
 
     <aside class="ledger" aria-labelledby="ledger-h">
@@ -129,17 +130,17 @@
         <div class="row"><dt>Broker fee on top</dt><dd>$0</dd></div>
         <div class="row"><dt>Legal fee<small>Flat admin fee instead</small></dt><dd>$999 + HST</dd></div>
         <div class="row"><dt>Appraisal</dt><dd>$0</dd></div>
-        <div class="row total"><dt>Total cost</dt><dd>$5,999</dd></div>
+        <div class="row total"><dt>Total upfront fees</dt><dd>$5,999<small>+ HST on the admin fee</small></dd></div>
       </dl>
       <dl class="versus"><dt>Typical private mortgage</dt><dd>$8,000–$9,750</dd></dl>
-      <p class="note">Interest not included. Fees can be capitalized. Typical figures are market estimates; full cost of borrowing is disclosed on the commitment.</p>
+      <p class="note">Plus $9.99/month admin fee. Interest not included. Fees can be capitalized. Typical figures are market estimates [source and date to confirm]; full cost of borrowing is disclosed on the commitment.</p>
     </aside>
   </div>
 </section>
 
 <section class="terms" aria-label="Key terms">
   <ul class="wrap">
-    <li><b>48 hr</b><span>Funding on our Quick &amp; Easy process, from signed commitment</span></li>
+    <li><b>48 hr</b><span>Funding on our Quick &amp; Easy process, from signed commitment once conditions are met</span></li>
     <li><b>9.99%</b><span>2nds at 65% LTV with 650+ beacon. Exceptions can apply.</span></li>
     <li><b>$0</b><span>Appraisal cost on our Quick &amp; Easy process</span></li>
     <li><b>4%</b><span>Referral fee, paid the Friday after funding</span></li>
@@ -176,8 +177,8 @@
     </div>
     <div class="qualify">
       <div><h3>Available for all credit types</h3><p>No minimum credit score, except 75% LTV needs a 650+ beacon.</p></div>
-      <div><h3>Available for all income types</h3><p>No income docs and no GDS/TDS calculation.</p></div>
-      <div><h3>4.9 out of 5 on Google</h3><p>100+ positive reviews. See why brokers and their clients rate the Quick &amp; Easy process.</p></div>
+      <div><h3>Available for all income types</h3><p>Equity-based: no income docs or GDS/TDS calculation required by LendHub.</p></div>
+      <div><h3>4.9 out of 5 on Google</h3><p>From 100+ Google reviews as of [date]. <a href="#">See the reviews</a> [link to confirm].</p></div>
     </div>
     <div class="watch" id="watch">
       <video controls preload="none" playsinline poster="assets/video-poster.jpg" width="1280" height="720" aria-label="How LendHub works for brokers, 85 seconds">
@@ -213,10 +214,10 @@
             <tr><th scope="row">Legal fee</th><td class="typ">$3,500–$4,000</td><td class="lh">$999 + HST<small>admin fee</small></td></tr>
             <tr><th scope="row">Appraisal</th><td class="typ">$500–$750</td><td class="lh">$0</td></tr>
           </tbody>
-          <tfoot><tr><th scope="row">Total cost</th><td class="typ">$8,000–$9,750</td><td class="lh">$5,999</td></tr></tfoot>
+          <tfoot><tr><th scope="row">Total cost</th><td class="typ">$8,000–$9,750</td><td class="lh">$5,999<small>+ HST on the admin fee</small></td></tr></tfoot>
         </table>
       </div>
-      <p class="foot">Fees can be capitalized. The 4% broker fee can be used 1:1 to buy down the rate. Illustrative only, for licensed mortgage professionals. Interest is not included; the borrower's full cost of borrowing is disclosed on the commitment and brokerage disclosure documents. Typical private mortgage figures are market estimates.</p>
+      <p class="foot">Fees can be capitalized. The 4% referral fee can be used 1:1 to buy down the rate. LendHub also charges a $9.99/month admin fee on the payment. Illustrative only, for licensed mortgage professionals. Interest is not included; the borrower's full cost of borrowing is disclosed on the commitment and brokerage disclosure documents. Typical private mortgage figures are market estimates [source and date to confirm].</p>
     </div>
   </div>
 </section>
@@ -233,12 +234,13 @@
       <li>Renovations</li>
       <li>Business owners</li>
       <li>Mortgage, tax &amp; other arrears</li>
-      <li>Debt payoff<span>To help rebuild the client's beacon</span></li>
+      <li>Debt consolidation</li>
       <li>Unexpected expenses<span>Car, tuition, home maintenance</span></li>
       <li>Spousal buyouts</li>
       <li>Any other use that needs speed for the client</li>
       <li>When breaking the existing mortgage is too costly</li>
     </ul>
+    <p class="uses-note">LendHub does not require income documents. Your brokerage's suitability assessment under FSRA Guidance MB0054INT, including the client's ability to pay and a documented exit strategy, still applies to every file.</p>
   </div>
 </section>
 
@@ -253,29 +255,31 @@
           <div class="platforms" aria-label="Accepted platforms"><span>Finmo</span><span>Velocity</span><span>Filogix</span><span>BOSS</span></div>
         </li>
         <li>
-          <h3>Commitment the same day</h3>
-          <p>[Confirm commitment turnaround with the deal desk.] Conditions listed once, not drip-fed.</p>
+          <h3>Your BDM reviews it with you</h3>
+          <p>Your BDM reads the file, confirms fit and lists the conditions so you can clear them in one pass.</p>
         </li>
         <li>
           <h3>Funded in 48 hours. You're paid Friday.</h3>
-          <p>No legals &amp; no appraisals on our Quick &amp; Easy Mortgage process: funded within 48 hours of signed commitment. Your referral fee goes out the Friday after funding.</p>
+          <p>No legals &amp; no appraisals on our Quick &amp; Easy Mortgage process: funded within 48 hours of signed commitment, once conditions are met. Your referral fee goes out the Friday after funding.</p>
         </li>
       </ol>
     </div>
     <div class="form">
       <h3>Not sure it fits? Ask first.</h3>
-      <p class="sub">Send the basics and your BDM calls you back the same business day. No borrower names or identifiers.</p>
-      <form action="#" method="post" onsubmit="return false">
+      <p class="sub">Send the basics and your BDM gets back to you. No borrower names or identifiers.</p>
+      <form id="ask" action="#" method="post">
         <label>Your name<input name="name" autocomplete="name" required></label>
-        <label>Brokerage and FSRA licence #<input name="brokerage" required></label>
+        <label>Brokerage<input name="brokerage" autocomplete="organization" required></label>
+        <label>Your FSRA licence #<input name="licence" required></label>
         <label>Licence class
-          <select name="class"><option>Mortgage Broker</option><option>Mortgage Agent Level 2</option><option>Mortgage Agent Level 1</option></select>
+          <select name="class"><option>Mortgage Broker</option><option>Mortgage Agent Level 2</option></select>
         </label>
         <label>Brokerage email<input type="email" name="email" autocomplete="email" required></label>
         <label>City, estimated value, existing mortgage balance, amount requested<textarea name="file" required></textarea></label>
-        <label class="check"><input type="checkbox" required><span>I confirm I am a licensed Ontario mortgage professional acting through a licensed brokerage, and I am not a borrower.</span></label>
-        <button class="btn btn-ink" type="submit">Send to my BDM</button>
-        <p class="fine">Business-to-business inquiry only. Nothing here is an approval, a rate quote or an offer to a borrower.</p>
+        <label class="check"><input type="checkbox" required><span>I hold a Mortgage Broker or Mortgage Agent Level 2 licence and act through a licensed Ontario brokerage. I am not a borrower.</span></label>
+        <button class="btn btn-ink" type="submit">Ask my BDM if it fits</button>
+        <p class="status" id="ask-status" role="status"></p>
+        <p class="fine">Business-to-business inquiry only. Nothing here is an approval, a rate quote or an offer to a borrower. We use these details only to respond to your inquiry. Privacy Officer: privacy@lend-hub.ca [to confirm].</p>
       </form>
     </div>
   </div>
@@ -288,9 +292,9 @@
       <p>Your BDM reads the file before you submit it, tells you if it fits, and chases the commitment for you.</p>
     </div>
     <div class="people">
-      <div class="person"><h3>Jason K.</h3><p class="role">Business Development Manager</p><a class="mail" href="mailto:jason.k@lend-hub.ca">jason.k@lend-hub.ca</a><br><a class="btn btn-line btn-sm" href="#">Book 15 minutes</a></div>
-      <div class="person"><h3>Esther Shleifer</h3><p class="role">Business Development Manager</p><a class="mail" href="mailto:esther.s@lend-hub.ca">esther.s@lend-hub.ca</a><br><a class="btn btn-line btn-sm" href="#">Book 15 minutes</a></div>
-      <div class="person"><h3>Gary Peis</h3><p class="role">Business Development Manager</p><a class="mail" href="#">[Gary's email]</a><br><a class="btn btn-line btn-sm" href="#">Book 15 minutes</a></div>
+      <div class="person"><h3>Jason K.</h3><p class="role">Business Development Manager</p><a class="mail" href="mailto:jason.k@lend-hub.ca">jason.k@lend-hub.ca</a></div>
+      <div class="person"><h3>Esther Shleifer</h3><p class="role">Business Development Manager</p><a class="mail" href="mailto:esther.s@lend-hub.ca">esther.s@lend-hub.ca</a></div>
+      <div class="person"><h3>Gary Peis</h3><p class="role">Business Development Manager</p><a class="mail" href="#">[Gary's email]</a></div>
     </div>
   </div>
 </section>
@@ -299,9 +303,9 @@
   <div class="wrap">
     <div class="sec-head"><h2 id="faq-h">Broker questions, answered</h2><p>The short answers. Your BDM has the long ones.</p></div>
     <div class="faq">
-      <details><summary>Does LendHub lend directly to borrowers?</summary><p>No. LendHub works only through licensed Ontario mortgage brokerages. Borrowers should speak with a licensed mortgage broker or agent.</p></details>
+      <details><summary>Does LendHub lend directly to borrowers?</summary><p>No. LendHub works only through licensed Ontario mortgage brokerages and is not itself a mortgage brokerage. Borrowers should speak with a licensed mortgage broker or agent.</p></details>
       <details><summary>What rates does LendHub offer on 2nd mortgages?</summary><p>2nd mortgages start at 9.99% at 65% LTV with a 650+ beacon. Exceptions can apply. Every rate is case specific and driven by LTV and credit.</p></details>
-      <details><summary>What is the Quick &amp; Easy Mortgage process?</summary><p>LendHub's own process for 2nd mortgages up to $100,000 net, higher on exception. No legals and no appraisals. Funded within 48 hours of signed commitment.</p></details>
+      <details><summary>What is the Quick &amp; Easy Mortgage process?</summary><p>LendHub's own process for 2nd mortgages up to $100,000 net, higher on exception. No legals and no appraisals. Funded within 48 hours of signed commitment, once conditions are met.</p></details>
       <details><summary>How is my referral fee paid?</summary><p>A 4% referral fee is built into the single LendHub lender fee, not added on top. It is paid the Friday after funding, or you can apply it 1:1 to buy down the rate.</p></details>
       <details><summary>Are there prepayment penalties?</summary><p>No. Terms are fully open, with no penalties on full or partial repayment.</p></details>
       <details><summary>Which submission platforms do you accept?</summary><p>Finmo, Velocity, Filogix and BOSS. You can also email the file to <a href="mailto:info@lend-hub.ca">info@lend-hub.ca</a>.</p></details>
@@ -327,13 +331,14 @@
   <div class="wrap">
     <div>
       <img src="assets/lendhub-logo.svg" alt="LendHub" width="108" height="24">
-      <p class="ink">2778886 Ontario Corp. operating as LendHub, a private mortgage lender in Ontario.</p>
+      <p class="ink">2778886 Ontario Corp. operating as LendHub, a private mortgage lender in Ontario. LendHub is not an FSRA-licensed mortgage brokerage and lends only through licensed mortgage brokerages.</p>
       <p class="ink">Mortgages funded by LendHub are administered by <a href="admin/">LendHub Admin Corp.</a>, a licensed Mortgage Administrator, FSRA Licence #[FSRA #]. LendHub and LendHub Admin Corp. are related companies under common ownership.</p>
-      <p>This site is intended solely for licensed Ontario mortgage brokers and mortgage agents acting through a licensed mortgage brokerage. It is not directed at borrowers or the public and must not be forwarded to them. LendHub does not deal directly with borrowers; all applications are submitted and disclosed through the broker of record. Nothing on this site is an offer, approval, rate quote or guarantee. Rates and terms are case specific, determined by LTV, credit and property, and may change without notice.</p>
+      <p>This site is intended solely for licensed Ontario mortgage brokers and Level 2 mortgage agents acting through a licensed mortgage brokerage. It is not directed at borrowers or the public and must not be forwarded to them. LendHub does not deal directly with borrowers; all applications are submitted and disclosed through the broker of record. Nothing on this site is an offer, approval, rate quote or guarantee. Rates and terms are case specific, determined by LTV, credit and property, and may change without notice.</p>
     </div>
     <div class="contact">
       <a href="tel:+18006757957">1.800.675.7957</a>
       <a href="mailto:info@lend-hub.ca">info@lend-hub.ca</a>
+      <p><a href="#" style="font-weight:400">Privacy policy</a> [to come]</p>
       <p>&copy; 2026 2778886 Ontario Corp.</p>
     </div>
   </div>
@@ -342,11 +347,11 @@
 <dialog class="pro" id="pro" aria-labelledby="pro-h">
   <div class="in">
     <img src="assets/lendhub-logo.svg" alt="LendHub" width="126" height="28">
-    <h2 id="pro-h">This site is for licensed Ontario mortgage brokers and agents only.</h2>
+    <h2 id="pro-h">This site is for Ontario mortgage brokers and Level 2 mortgage agents only.</h2>
     <p>LendHub is a private mortgage lender. We work only through licensed mortgage brokerages and do not deal directly with borrowers. This is business-to-business lending information. It is not directed at the public, is not an offer, approval or rate guarantee, and must not be forwarded to borrowers.</p>
     <p class="muted">Rates and terms are case specific, determined by LTV, credit and property, and may change without notice.</p>
     <div class="acts">
-      <button class="btn btn-ink" type="button" id="pro-yes">I'm a licensed broker or agent</button>
+      <button class="btn btn-ink" type="button" id="pro-yes">I'm a broker or Level 2 agent</button>
       <a class="btn btn-line" href="https://www.fsrao.ca/consumers/mortgage-brokering/working-mortgage-professional" id="pro-no">I'm a borrower</a>
     </div>
     <p class="muted" style="margin-top:18px">Borrowers: please work with a licensed mortgage brokerage. 2778886 Ontario Corp. operating as LendHub. Mortgages administered by LendHub Admin Corp., FSRA Licence #[FSRA #], a related company.</p>
@@ -368,6 +373,8 @@
       d.close();
     });
   }
+  var f=document.getElementById('ask');
+  if(f){f.addEventListener('submit',function(e){e.preventDefault();document.getElementById('ask-status').textContent='Preview only: this form is not connected yet. Email info@lend-hub.ca or your BDM directly.';});}
 })();
 </script>
 </body>

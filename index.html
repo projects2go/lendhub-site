@@ -17,10 +17,10 @@
   <div class="box">
     <img src="assets/lendhub-logo.svg" alt="LendHub" width="126" height="28">
     <h1>Broker access</h1>
-    <p>This site is for licensed Ontario mortgage brokers and agents acting through a licensed brokerage. Enter the access code from your BDM or the weekly LendHub update.</p>
+    <p>This site is for Ontario mortgage brokers and Level 2 mortgage agents acting through a licensed brokerage. Enter the access code from your BDM or the weekly LendHub update.</p>
     <form id="g" novalidate>
       <label>Access code<input id="code" type="password" autocomplete="off" required></label>
-      <label class="check"><input id="att" type="checkbox" required><span>I'm a licensed Ontario mortgage broker or agent, not a borrower.</span></label>
+      <label class="check"><input id="att" type="checkbox" required><span>I hold a Mortgage Broker or Level 2 Agent licence. I am not a borrower.</span></label>
       <p class="err" id="err" role="alert"></p>
       <button class="btn btn-ink" type="submit">Enter</button>
     </form>
@@ -31,7 +31,7 @@
 <script>
 document.getElementById('g').addEventListener('submit',function(e){
   e.preventDefault();var err=document.getElementById('err');
-  if(!document.getElementById('att').checked){err.textContent='Confirm you are a licensed broker or agent to continue.';return;}
+  if(!document.getElementById('att').checked){err.textContent='Confirm you hold a Mortgage Broker or Level 2 Agent licence to continue.';return;}
   if(document.getElementById('code').value.trim()!=='broker2026'){err.textContent='That access code isn’t right. Check with your BDM.';return;}
   try{sessionStorage.setItem('lh_gate','1')}catch(x){}
   location.href='home.html';
