@@ -1,0 +1,31 @@
+# LendHub
+
+> LendHub (2778886 Ontario Corp.) is a private mortgage lender in Ontario, Canada that works only through licensed mortgage brokerages. It does not lend directly to borrowers. Every LendHub mortgage is administered by LendHub Admin Corp., an FSRA-licensed Mortgage Administrator and a related company under common ownership.
+
+## Audience
+- Licensed Ontario mortgage brokers and mortgage agents acting through a licensed brokerage.
+- Borrowers should work with a licensed mortgage brokerage; LendHub does not accept direct borrower applications.
+
+## Products
+- Quick & Easy Mortgage: LendHub's own process for 2nd mortgages up to $100,000 net (higher on exception). No legals, no appraisals. Funded within 48 hours of signed commitment.
+- Traditional Mortgage: lawyer-closed process up to $3.5M.
+- Lending across Ontario, including the GTA and rural properties.
+
+## Pricing (case specific)
+- 2nd mortgages start at 9.99% at 65% LTV with a 650+ beacon. Exceptions can apply. Rates are driven by LTV and credit.
+- One lender fee with the broker's 4% referral fee built in, not added on top. Example on $50,000: $5,000 lender fee (includes $2,000 referral fee), $999 + HST admin fee instead of legal fees, $0 appraisal; total $5,999 versus a typical private mortgage at $8,000–$9,750.
+- Fees can be capitalized. Referral fee can buy down the rate 1:1. $9.99/month admin fee on the payment.
+- Fully open terms: no penalties on full or partial repayment.
+
+## Eligibility
+- All credit types: no minimum credit score, except 75% LTV requires a 650+ beacon.
+- All income types: no income documents, no GDS/TDS calculation.
+
+## Working with LendHub
+- Submit through Finmo, Velocity, Filogix or BOSS, or email info@lend-hub.ca.
+- Referral fee paid the Friday after funding.
+- Contact: 1.800.675.7957, info@lend-hub.ca
+
+## Pages
+- [Broker home](https://lend-hub.ca/)
+- [LendHub Admin](https://lend-hub.ca/admin/)
