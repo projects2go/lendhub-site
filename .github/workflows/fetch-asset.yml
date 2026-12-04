@@ -1,0 +1,24 @@
+name: Fetch asset
+on:
+  workflow_dispatch:
+    inputs:
+      url: { description: "Source URL", required: true }
+      path: { description: "Repo path to write", required: true }
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and optimise
+        env: { SRC: "${{ inputs.url }}", DEST: "${{ inputs.path }}" }
+        run: |
+          curl -fsSL "$SRC" -o /tmp/src.png
+          sudo apt-get -qq install -y webp >/dev/null
+          python3 -c "from PIL import Image; im=Image.open('/tmp/src.png').convert('RGB'); im.thumbnail((2048,2048)); im.save('$DEST', quality=80, optimize=True, progressive=True)"
+          ls -la "$DEST"
+      - name: Commit
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -A && git commit -m "Add asset ${{ inputs.path }}" && git push
