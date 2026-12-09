@@ -275,3 +275,16 @@ dialog.pro::backdrop{background:rgba(20,52,92,.78);backdrop-filter:blur(3px)}
 .hero .wrap{width:100%;box-sizing:border-box}
 @media (max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero::before{background-position:72% 60%}}
 .watch-sec{padding-top:clamp(40px,5vw,64px);padding-bottom:clamp(40px,5vw,64px)}
+
+/* product comparison chart (from client Excel, Dec 2026) */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ptbl{width:100%;border-collapse:collapse;background:var(--white);border-top:2px solid var(--ink)}
+.ptbl th,.ptbl td{padding:16px 18px;text-align:left;border-bottom:1px solid var(--rule);vertical-align:top;font-size:var(--t-b)}
+.ptbl thead th{font-size:var(--t-l);font-weight:800;letter-spacing:-.01em;color:var(--ink);padding-top:22px;padding-bottom:18px}
+.ptbl thead th span{display:block;margin-top:6px;font-size:var(--t-s);font-weight:600;color:var(--hub-deep);letter-spacing:0}
+.ptbl tbody th{width:18%;font-size:var(--t-s);font-weight:600;color:var(--steel)}
+.ptbl .qe{background:var(--wash)}
+.ptbl thead th.qe{background:var(--ink);color:var(--white)}
+.ptbl thead th.qe span{color:#C3D0E4}
+.ptbl td strong{font-weight:800}
+@media (max-width:700px){.ptbl th,.ptbl td{padding:12px 10px;font-size:var(--t-s)}.ptbl thead th{font-size:var(--t-m)}.ptbl tbody th{width:auto}}
