@@ -103,7 +103,6 @@
       <a href="#fees">Fees</a>
       <a href="#uses">Uses of funds</a>
       <a href="#submit">Send a file</a>
-      <a href="#bdm">Your BDM</a>
       <a href="#faq">FAQ</a>
     </nav>
     <a class="btn btn-ink btn-sm" href="#submit">Send a file</a>
@@ -245,8 +244,8 @@
           <div class="platforms" aria-label="Accepted platforms"><span>Finmo</span><span>Velocity</span><span>Filogix</span><span>BOSS</span></div>
         </li>
         <li>
-          <h3>Your BDM reviews it with you</h3>
-          <p>Your BDM reads the file, confirms fit and lists the conditions so you can clear them in one pass.</p>
+          <h3>We review it with you</h3>
+          <p>We read the file, confirm fit and list the conditions so you can clear them in one pass.</p>
         </li>
         <li>
           <h3>Funded in 48 hours. You're paid Friday.</h3>
@@ -256,7 +255,7 @@
     </div>
     <div class="form">
       <h3>Not sure it fits? Ask first.</h3>
-      <p class="sub">Send the basics and your BDM gets back to you. No borrower names or identifiers.</p>
+      <p class="sub">Send the basics and our team gets back to you. No borrower names or identifiers.</p>
       <form id="ask" action="#" method="post">
         <label>Your name<input name="name" autocomplete="name" required></label>
         <label>Brokerage<input name="brokerage" autocomplete="organization" required></label>
@@ -267,7 +266,7 @@
         <label>Brokerage email<input type="email" name="email" autocomplete="email" required></label>
         <label>City, estimated value, existing mortgage balance, amount requested<textarea name="file" required></textarea></label>
         <label class="check"><input type="checkbox" required><span>I hold a Mortgage Broker or Mortgage Agent Level 2 licence and act through a licensed Ontario brokerage. I am not a borrower.</span></label>
-        <button class="btn btn-ink" type="submit">Ask my BDM if it fits</button>
+        <button class="btn btn-ink" type="submit">Ask if it fits</button>
         <p class="status" id="ask-status" role="status"></p>
         <p class="fine">Business-to-business inquiry only. Nothing here is an approval, a rate quote or an offer to a borrower. We use these details only to respond to your inquiry. See our <a href="privacy.html">Privacy Policy</a>. Privacy Officer: <a href="mailto:info@lend-hub.ca">info@lend-hub.ca</a>.</p>
       </form>
@@ -275,23 +274,9 @@
   </div>
 </section>
 
-<section class="sec" id="bdm" aria-labelledby="bdm-h">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 id="bdm-h">Your dedicated BDM</h2>
-      <p>Your BDM reads the file before you submit it, tells you if it fits, and chases the commitment for you.</p>
-    </div>
-    <div class="people">
-      <div class="person"><h3>Jason K.</h3><p class="role">Business Development Manager</p><a class="mail" href="mailto:jason.k@lend-hub.ca">jason.k@lend-hub.ca</a></div>
-      <div class="person"><h3>Esther Shleifer</h3><p class="role">Business Development Manager</p><a class="mail" href="mailto:esther.s@lend-hub.ca">esther.s@lend-hub.ca</a></div>
-      <div class="person"><h3>Gary Peis</h3><p class="role">Business Development Manager</p><a class="mail" href="#"><mark class="need" style="background:#FFE14D;color:#14345C;padding:1px 5px;border-radius:3px;font-weight:700;box-decoration-break:clone;-webkit-box-decoration-break:clone">NEEDED: Gary's email</mark></a></div>
-    </div>
-  </div>
-</section>
-
 <section class="sec alt" id="faq" aria-labelledby="faq-h">
   <div class="wrap">
-    <div class="sec-head"><h2 id="faq-h">Broker questions, answered</h2><p>The short answers. Your BDM has the long ones.</p></div>
+    <div class="sec-head"><h2 id="faq-h">Broker questions, answered</h2><p>The short answers. Email info@lend-hub.ca for the long ones.</p></div>
     <div class="faq">
       <details><summary>Does LendHub lend directly to borrowers?</summary><p>No. LendHub works only through licensed Ontario mortgage brokerages and is not itself a mortgage brokerage. Borrowers should speak with a licensed mortgage broker or agent.</p></details>
       <details><summary>What rates does LendHub offer on 2nd mortgages?</summary><p>2nd mortgages start at 9.99% at 65% LTV with a 650+ beacon. Exceptions can apply. Every rate is case specific and driven by LTV and credit.</p></details>
@@ -365,7 +350,7 @@
     });
   }
   var f=document.getElementById('ask');
-  if(f){f.addEventListener('submit',function(e){e.preventDefault();document.getElementById('ask-status').textContent='Preview only: this form is not connected yet. Email info@lend-hub.ca or your BDM directly.';});}
+  if(f){f.addEventListener('submit',function(e){e.preventDefault();document.getElementById('ask-status').textContent='Preview only: this form is not connected yet. Email info@lend-hub.ca.';});}
 })();
 </script>
 </body>
