@@ -1,6 +1,6 @@
 # LendHub
 
-> LendHub (2778886 Ontario Corp.) is a private mortgage lender, not a mortgage brokerage, in Ontario, Canada that works only through licensed mortgage brokerages. It does not lend directly to borrowers. Every LendHub mortgage is administered by LendHub Admin Corp., an FSRA-licensed Mortgage Administrator and a related company under common ownership.
+> LendHub (2778886 Ontario Corp.) is a private mortgage lender, not a mortgage brokerage, in Ontario, Canada that works only through licensed mortgage brokerages. It does not lend directly to borrowers. Every LendHub mortgage is administered by LendHub Admin Corp., an FSRA-licensed Mortgage Administrator (Licence #13590) and a related company under common ownership.
 
 ## Audience
 - Licensed Ontario mortgage brokers and Level 2 mortgage agents acting through a licensed brokerage.
