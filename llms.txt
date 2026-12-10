@@ -13,7 +13,7 @@
 
 ## Pricing (case specific)
 - 2nd mortgages start at 9.99% at 65% LTV with a 650+ beacon. Exceptions can apply. Rates are driven by LTV and credit.
-- One lender fee with the broker's 4% referral fee built in, not added on top. Example on $50,000: $5,000 lender fee (includes $2,000 referral fee), $999 + HST admin fee instead of legal fees, $0 appraisal; total $5,999 + HST on the admin fee, plus $9.99/month, versus a typical private mortgage at $8,000–$9,750.
+- LendHub pays the broker a 4% referral fee. Example on $50,000: $5,000 lender fee (includes $2,000 referral fee), $999 + HST admin fee instead of legal fees, $0 appraisal; total $5,999 + HST on the admin fee, plus $9.99/month, versus a typical private mortgage at $8,000–$9,750.
 - Fees can be capitalized. Referral fee can buy down the rate 1:1. $9.99/month admin fee on the payment.
 - 1-year term, fully open: no penalties on full or partial repayment.
 
