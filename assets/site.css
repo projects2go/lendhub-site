@@ -301,11 +301,10 @@ dialog.pro::backdrop{background:rgba(20,52,92,.78);backdrop-filter:blur(3px)}
 #products,#uses,#faq{background:var(--paper)}
 #watch,#products,#fees,#uses,#submit,#faq{border-top:1px solid var(--rule)}
 
-/* fees: header + large centred chart */
-.fees-wide > h2{font-size:var(--t-xl);text-align:center;max-width:22ch;margin:0 auto clamp(28px,4vw,48px)}
-.fees-wide .fees-body{max-width:980px;margin:0 auto}
-.fees-wide .tbl{font-size:clamp(1rem,1.35vw,1.2rem)}
-.fees-wide .tbl caption{font-size:1.1rem;text-align:center}
-.fees-wide .tbl th,.fees-wide .tbl td{padding-top:18px;padding-bottom:18px}
-.fees-wide .tbl tfoot th,.fees-wide .tbl tfoot td{font-size:1.3em}
-.fees-wide .foot{text-align:center;font-size:.95rem;line-height:1.6;max-width:78ch;margin:18px auto 0}
+/* fees table mirrors product table */
+.ftbl td small{display:block;margin-top:4px;font-size:var(--t-xs);font-weight:500;color:var(--steel)}
+.ftbl tfoot th,.ftbl tfoot td{border-top:2px solid var(--ink);border-bottom:0;font-size:var(--t-m);font-weight:800;color:var(--ink);padding-top:20px;padding-bottom:20px}
+.ftbl tfoot th{font-size:var(--t-s);font-weight:700;color:var(--ink)}
+.ftbl tbody td{color:var(--steel)}
+.ftbl tbody td.qe{color:var(--ink)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
