@@ -289,4 +289,4 @@ dialog.pro::backdrop{background:rgba(20,52,92,.78);backdrop-filter:blur(3px)}
 .ptbl td strong{font-weight:800}
 @media (max-width:700px){.ptbl th,.ptbl td{padding:12px 10px;font-size:var(--t-s)}.ptbl thead th{font-size:var(--t-m)}.ptbl tbody th{width:auto}}
 
-.sec-head .lead-center{grid-column:1/-1;justify-self:center;text-align:center;max-width:none;font-size:clamp(1.4rem,2.6vw,2rem);font-weight:700;color:var(--hub-deep);letter-spacing:-.01em;margin-top:8px}
+.sec-head .lead-center{align-self:center;justify-self:start;text-align:left;max-width:none;font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.15;font-weight:800;color:var(--hub-deep);letter-spacing:-.015em}
