@@ -18,7 +18,7 @@
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f);font-size:var(--t-b);line-height:1.55;-webkit-font-smoothing:antialiased}
-.ledger dd,.terms b,.tbl td,.product .cap{font-variant-numeric:tabular-nums}
+
 img,video,svg{display:block;max-width:100%}
 a{color:var(--hub-deep);text-underline-offset:3px;text-decoration-thickness:1px}
 a:hover{color:var(--ink)}
@@ -259,7 +259,7 @@ dialog.pro::backdrop{background:rgba(20,52,92,.78);backdrop-filter:blur(3px)}
 .hero-terms li{padding:24px 22px 30px;border-left:1px solid rgba(255,255,255,.18)}
 .hero-terms li:first-child{border-left:0;padding-left:0}
 .hero-terms{border-top:0;position:relative}.hero-terms::before{content:"";position:absolute;left:var(--gut);right:var(--gut);top:0;border-top:1px solid rgba(255,255,255,.25)}
-.hero-terms b{display:block;font-size:var(--t-xl);font-weight:800;letter-spacing:-.02em;line-height:1;font-variant-numeric:tabular-nums}
+.hero-terms b{display:block;font-size:var(--t-xl);font-weight:800;letter-spacing:-.02em;line-height:1}
 .hero-terms span{display:block;margin-top:8px;font-size:var(--t-s);color:#C3D0E4;line-height:1.45}
 .hero-fine{font-size:var(--t-xs);color:var(--steel);padding-top:16px;padding-bottom:0;max-width:var(--max)}
 @media (max-width:900px){
