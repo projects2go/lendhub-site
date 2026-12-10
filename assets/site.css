@@ -295,3 +295,8 @@ dialog.pro::backdrop{background:rgba(20,52,92,.78);backdrop-filter:blur(3px)}
 
 .sec-head.sec-head-full{display:block}
 .sec-head.sec-head-full h2{max-width:none}
+
+/* strict alternating section bands */
+#watch,#fees,#submit{background:#fff}
+#products,#uses,#faq{background:var(--paper)}
+#watch,#products,#fees,#uses,#submit,#faq{border-top:1px solid var(--rule)}
