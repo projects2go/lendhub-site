@@ -308,3 +308,6 @@ dialog.pro::backdrop{background:rgba(20,52,92,.78);backdrop-filter:blur(3px)}
 .ftbl tbody td{color:var(--steel)}
 .ftbl tbody td.qe{color:var(--ink)}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* footnotes carry the blue side rule */
+.foot{border-left:3px solid var(--hub);padding-left:14px;font-size:var(--t-s);margin-top:20px}
