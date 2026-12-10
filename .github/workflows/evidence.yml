@@ -1,0 +1,50 @@
+name: Capture fee-source evidence
+on:
+  workflow_dispatch:
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm i playwright@1.47.2 && npx playwright install --with-deps chromium
+      - run: |
+          cat > cap.js <<'JS'
+          const { chromium } = require('playwright');
+          const pages = [
+            ['rateshop', 'https://rateshop.ca/learn/market-commentary/private-mortgage-cost-canada/'],
+            ['lendmax', 'https://lendmax.ca/second-and-third-mortgage/'],
+            ['private-mortgages-canada', 'https://mortgage-alchemy.pages.dev/insights/true-cost-private-mortgage-ontario'],
+          ];
+          (async () => {
+            const b = await chromium.launch();
+            const ctx = await b.newContext({ viewport: { width: 1280, height: 900 }, locale: 'en-CA' });
+            const stamp = new Date().toISOString();
+            for (const [name, url] of pages) {
+              const p = await ctx.newPage();
+              try {
+                await p.goto(url, { waitUntil: 'networkidle', timeout: 60000 });
+              } catch (e) { console.log('load warn', name, e.message); }
+              await p.waitForTimeout(2500);
+              await p.evaluate((s) => {
+                const d = document.createElement('div');
+                d.textContent = 'Captured ' + s + ' UTC from ' + location.href;
+                d.style.cssText = 'position:relative;z-index:99999;background:#FFE14D;color:#000;font:600 14px/1.4 Arial;padding:8px 12px';
+                document.body.prepend(d);
+              }, stamp);
+              await p.screenshot({ path: `out/${name}.png`, fullPage: true });
+              await p.emulateMedia({ media: 'screen' });
+              await p.pdf({ path: `out/${name}.pdf`, printBackground: true, format: 'Letter' });
+              console.log('ok', name);
+              await p.close();
+            }
+            await b.close();
+          })();
+          JS
+          mkdir -p out && node cap.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fee-evidence
+          path: out/
+          retention-days: 90
