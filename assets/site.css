@@ -292,3 +292,6 @@ dialog.pro::backdrop{background:rgba(20,52,92,.78);backdrop-filter:blur(3px)}
 .sec-head .lead-center{align-self:center;justify-self:end;text-align:right;max-width:none;font-size:clamp(1.5rem,2.45vw,2.15rem);line-height:1.15;font-weight:800;color:var(--hub-deep);letter-spacing:-.015em}
 @media (min-width:901px){.sec-head .lead-center{white-space:nowrap}}
 @media (max-width:900px){.sec-head .lead-center{justify-self:start;text-align:left}}
+
+.sec-head.sec-head-full{display:block}
+.sec-head.sec-head-full h2{max-width:none}
